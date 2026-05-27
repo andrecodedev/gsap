@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSAP Premium Experience | Carbon Velocity</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=3">
+    <!-- GSAP Core & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- Smooth scroll wrapper element -->
+    <div id="scroll-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-container">
+                <nav class="nav-bar">
+                    <span class="logo">CARBON.V</span>
+                    <ul class="nav-links">
+                        <li><a href="#performance">Performance</a></li>
+                        <li><a href="#technology">Tecnologia</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="title-line">VELOCIDADE</span>
+                        <span class="title-line gradient-text">REDEFINIDA</span>
+                    </h1>
+                    <p class="hero-subtitle">Sinta o poder da engenharia de precisão e aerodinâmica avançada combinadas em uma única máquina de corrida.</p>
+                    <div class="hero-cta-group">
+                        <button class="btn btn-primary" id="cta-btn">Experimentar</button>
+                        <button class="btn btn-secondary">Especificações</button>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="visual-card">
+                        <span class="card-tag">AERODYNAMICS</span>
+                        <h3>800 HP</h3>
+                        <p>Força pura e aerodinâmica ativa controlada por IA.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Horizontal Scroll Feature Section (GSAP Showpiece) -->
+        <section class="horizontal-section" id="performance">
+            <div class="pin-wrap">
+                <div class="horizontal-title-container">
+                    <h2 class="section-title">CARBON TECH</h2>
+                </div>
+                
+                <div class="cards-container">
+                    <div class="tech-card">
+                        <span class="card-num">01</span>
+                        <h3>Chassi Monocoque</h3>
+                        <p>Fibra de carbono de grau aeroespacial para rigidez torcional máxima e peso mínimo.</p>
+                    </div>
+                    <div class="tech-card featured">
+                        <span class="card-num">02</span>
+                        <h3>Suspensão Ativa</h3>
+                        <p>Ajustes milimétricos em tempo real a cada curva para máxima aderência.</p>
+                    </div>
+                    <div class="tech-card">
+                        <span class="card-num">03</span>
+                        <h3>Motor Híbrido V8</h3>
+                        <p>Aceleração instantânea combinando propulsão elétrica e combustão de alta eficiência.</p>
+                    </div>
+                    <div class="tech-card">
+                        <span class="card-num">04</span>
+                        <h3>Aerodinâmica Ativa</h3>
+                        <p>Flaps móveis eletrônicos que otimizam o downforce conforme a velocidade nas curvas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Details / Text Reveal Section -->
+        <section class="details-section" id="technology">
+            <div class="container">
+                <div class="details-grid">
+                    <div class="details-text-wrap">
+                        <h2 class="reveal-text">Construído para superar limites. Cada detalhe foi refinado nos túneis de vento mais avançados do mundo.</h2>
+                    </div>
+                    <div class="details-stats">
+                        <div class="stat-item">
+                            <span class="stat-num" data-target="2.1">0.0</span><span class="stat-suffix">s</span>
+                            <p>0 a 100 km/h</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num" data-target="350">0</span><span class="stat-suffix">km/h</span>
+                            <p>Velocidade Máxima</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Signature Section -->
+        <section class="signature-section">
+            <div class="container signature-container">
+                <span class="section-tag">ASSINATURA DE PERFORMANCE</span>
+                <div class="signature-wrap">
+                    <svg viewBox="0 0 700 180" class="signature-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- 'André' em escrita cursiva contínua (Linha única) -->
+                        <path class="signature-path" d="M 50,110 C 50,60 85,35 110,35 C 125,35 135,65 120,95 C 105,120 75,130 65,115 C 60,100 85,80 110,80 C 128,80 142,95 150,110 C 155,120 165,80 173,80 C 180,80 182,110 190,110 C 198,110 202,80 210,80 C 218,80 220,110 232,110 C 240,110 252,98 248,78 C 244,60 256,45 260,45 C 264,45 261,110 270,110 C 278,110 282,80 290,80 C 294,80 298,80 302,84 C 304,88 300,110 308,110 C 316,110 332,85 340,93 C 345,98 337,110 353,110" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <!-- Acento agudo no 'é' de André -->
+                        <path class="signature-path" d="M 325,70 Q 335,62 340,58" stroke="currentColor" stroke-width="4" stroke-linecap="round" />
+                        <!-- 'Vitor' em escrita cursiva contínua na mesma linha -->
+                        <path class="signature-path" d="M 390,110 C 390,70 410,70 420,70 C 430,70 435,95 440,110 C 445,120 450,120 455,95 C 460,75 463,75 467,82 C 471,90 467,110 475,110 C 483,110 487,90 491,90 C 495,90 493,110 499,110 C 503,110 508,82 511,60 C 513,45 515,45 517,45 C 519,45 515,110 521,110 C 527,110 535,95 541,95 C 547,95 543,110 549,110 C 555,110 563,95 569,95 C 575,95 571,110 577,110 C 583,110 592,100 598,100" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <!-- Traço do 't' em Vitor -->
+                        <path class="signature-path" d="M 502,85 L 522,85" stroke="currentColor" stroke-width="4" stroke-linecap="round" />
+                    </svg>
+                </div>
+                <h3 class="signature-name">André Vitor</h3>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; 2026 Carbon Velocity. Criado para testes de GSAP.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js?v=3"></script>
+</body>
+</html>
